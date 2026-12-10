@@ -12,4 +12,5 @@ export const techs: Record<Tech, { label: string; icon: string }> = {
   mysql: { label: 'MySQL', icon: 'simple-icons:mysql' },
   tailwindcss: { label: 'Tailwind CSS', icon: 'simple-icons:tailwindcss' },
   docker: { label: 'Docker', icon: 'simple-icons:docker' },
+  mongodb: { label: 'MongoDB', icon: 'simple-icons:mongodb' },
 }

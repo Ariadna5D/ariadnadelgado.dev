@@ -12,6 +12,7 @@ export type Tech =
   | 'mysql'
   | 'tailwindcss'
   | 'docker'
+  | 'mongodb'
 
 export interface ProjectLinks {
   demo?: string

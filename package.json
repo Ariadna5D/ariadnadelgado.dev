@@ -15,6 +15,9 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
+    "@iconify-json/lucide": "^1.2.165",
+    "@iconify-json/simple-icons": "^1.2.106",
+    "@nuxt/icon": "^2.6.5",
     "@tailwindcss/vite": "^4.3.5",
     "nuxt": "^4.7.1",
     "tailwindcss": "^4.3.5",

@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Remove Tailwind's default palette: only the colors below exist */
+  --color-*: initial;
+
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* Primary: amethyst violet (main brand color, ~30%) */
+  --color-primary-50: #f7f5fe;
+  --color-primary-100: #edeafe;
+  --color-primary-200: #ded6ff;
+  --color-primary-300: #c8b8fe;
+  --color-primary-400: #af90fc;
+  --color-primary-500: #9869f4;
+  --color-primary-600: #8542e7;
+  --color-primary-700: #7031c5;
+  --color-primary-800: #5b24a0;
+  --color-primary-900: #481e7e;
+  --color-primary-950: #2c0c51;
+
+  /* Accent: gold, complementary to primary (details only, ~10%) */
+  --color-accent-50: #fffae8;
+  --color-accent-100: #fff2c8;
+  --color-accent-200: #ffe499;
+  --color-accent-300: #ffd258;
+  --color-accent-400: #f9bf07;
+  --color-accent-500: #e7ad08;
+  --color-accent-600: #c38e01;
+  --color-accent-700: #9c6e01;
+  --color-accent-800: #7c5501;
+  --color-accent-900: #654201;
+  --color-accent-950: #412801;
+
+  /* Surface: violet-tinted neutrals for backgrounds, text and borders (~60%) */
+  --color-surface-50: #faf8fd;
+  --color-surface-100: #f1eff4;
+  --color-surface-200: #e1dee7;
+  --color-surface-300: #c8c6ce;
+  --color-surface-400: #a39fac;
+  --color-surface-500: #7d7986;
+  --color-surface-600: #5f5b68;
+  --color-surface-700: #474253;
+  --color-surface-800: #322d3d;
+  --color-surface-900: #201b2a;
+  --color-surface-950: #150f1e;
+}

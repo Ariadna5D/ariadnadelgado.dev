@@ -1,4 +1,4 @@
-import type { Tech } from '~/types/project'
+import type { Tech } from '~/types/tech'
 
 export const techs: Record<Tech, { label: string; icon: string }> = {
   vue: { label: 'Vue', icon: 'simple-icons:vuedotjs' },

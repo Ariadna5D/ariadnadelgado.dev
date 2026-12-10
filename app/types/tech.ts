@@ -1,0 +1,13 @@
+export type Tech =
+  | 'typescript'
+  | 'javascript'
+  | 'vue'
+  | 'nuxt'
+  | 'react'
+  | 'nestjs'
+  | 'nodejs'
+  | 'postgresql'
+  | 'mysql'
+  | 'tailwindcss'
+  | 'docker'
+  | 'mongodb'

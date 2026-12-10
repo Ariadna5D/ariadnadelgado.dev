@@ -1,18 +1,5 @@
+import type { Tech } from '~/types/tech'
 export type ProjectTag = 'live' | 'in-progress' | 'open-source'
-
-export type Tech =
-  | 'typescript'
-  | 'javascript'
-  | 'vue'
-  | 'nuxt'
-  | 'react'
-  | 'nestjs'
-  | 'nodejs'
-  | 'postgresql'
-  | 'mysql'
-  | 'tailwindcss'
-  | 'docker'
-  | 'mongodb'
 
 export interface ProjectLinks {
   demo?: string

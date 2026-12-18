@@ -10,7 +10,7 @@ const groups: { kind: TimelineKind; icon: string }[] = [
 </script>
 
 <template>
-  <section id="experience" class="scroll-mt-20 border-t border-surface-200">
+  <section id="experience" class="scroll-mt-20 border-t border-surface-200 bg-white/40">
     <div class="mx-auto max-w-5xl px-6 py-24">
       <SectionsSectionHeading
         :eyebrow="$t('sections.experience.eyebrow')"

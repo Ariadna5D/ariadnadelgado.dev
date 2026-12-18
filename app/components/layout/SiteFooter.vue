@@ -53,7 +53,7 @@ const socials = [
               :href="profile.links.source"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center gap-1 underline-offset-4 hover:text-primary-700 hover:underline"
+              class="inline-flex items-center gap-1 py-1.5 underline-offset-4 hover:text-primary-700 hover:underline"
             >
               {{ $t('footer.source') }}
               <Icon name="lucide:arrow-up-right" class="size-3.5" aria-hidden="true" />
@@ -62,7 +62,7 @@ const socials = [
 
           <a
             href="#top"
-            class="group inline-flex items-center gap-1 underline-offset-4 hover:text-primary-700 hover:underline"
+            class="group inline-flex items-center gap-1 py-1.5 underline-offset-4 hover:text-primary-700 hover:underline"
           >
             {{ $t('footer.backToTop') }}
             <Icon

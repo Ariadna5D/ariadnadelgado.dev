@@ -47,7 +47,9 @@
   },
   "a11y": {
     "languageSwitcher": "Cambiar idioma",
-    "mainNav": "Navegación principal"
+    "mainNav": "Navegación principal",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú"
   },
   "nav": {
     "projects": "Proyectos",

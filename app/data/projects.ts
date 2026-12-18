@@ -34,13 +34,6 @@ export const projects: Project[] = [
 
   // Others
   {
-    id: 'brujula',
-    featured: false,
-    tags: ['in-progress'],
-    stack: ['typescript', 'nestjs', 'vue', 'postgresql', 'docker'],
-    links: {},
-  },
-  {
     id: 'onubhiking',
     featured: false,
     tags: ['live', 'open-source'],

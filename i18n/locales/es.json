@@ -56,15 +56,15 @@
   },
   "nav": {
     "projects": "Proyectos",
+    "experience": "Experiencia",
     "about": "Sobre mí",
     "contact": "Contacto"
   },
   "hero": {
-    "status": "Disponible · remoto o Sevilla",
+    "status": "Disponible para trabajar",
     "greeting": "Hola, soy",
     "role": "Desarrolladora web full-stack junior",
     "summary": "Construyo aplicaciones web de principio a fin con Vue, React, NestJS y TypeScript: desde el diseño de la base de datos hasta la interfaz que usa la gente.",
-    "location": "Huelva, España",
     "ctaProjects": "Ver mis proyectos",
     "ctaContact": "Hablemos"
   },
@@ -79,22 +79,80 @@
     "about": {
       "eyebrow": "Sobre mí",
       "title": "Un poco sobre mí",
-      "p1": "Me titulé en Desarrollo de Aplicaciones Web (DAW) con el mejor expediente de Informática del IES San Sebastián. Como proyecto final hice sola Geckard: un tablero kanban con actualizaciones en tiempo real, roles y pagos con Stripe.",
-      "p2": "En mis prácticas en STEMDO coordiné, junto a otro compañero, a un equipo de siete personas que desarrolló con Vue y NestJS una web interna de gamificación de cursos, con Scrum y Kanban.",
-      "p3": "Antes del desarrollo web estudié animación 3D y desarrollo de videojuegos, así que me importa cómo se ven y se sienten las cosas. Además, soy monitora scout voluntaria desde hace seis años.",
       "skills": {
         "frontend": "Frontend",
         "backend": "Backend",
         "databases": "Bases de datos",
         "tools": "Herramientas"
+      },
+      "intro": "Soy desarrolladora full-stack junior. Me gusta llevar una idea desde la base de datos hasta la pantalla, y hacerlo en equipo.",
+      "highlights": {
+        "geckard": {
+          "title": "He hecho sola una app full-stack.",
+          "text": "Geckard, mi proyecto final: un tablero kanban con tiempo real, roles y permisos, y pagos con Stripe. Me titulé con el mejor expediente de Informática de mi centro."
+        },
+        "team": {
+          "title": "He coordinado un equipo de siete personas.",
+          "text": "Junto a otro compañero, para crear con Vue y NestJS una web interna de gamificación de cursos. Organizaba las reuniones, estimaba tareas y mantenía el Scrum y el Kanban."
+        },
+        "jam": {
+          "title": "He liderado dos equipos de videojuegos.",
+          "text": "Coordiné Don't Steal Our King, el proyecto final en grupo del curso de videojuegos, y mi equipo en la Global Game Jam 2024 (MálagaJam), haciendo tanto arte como programación."
+        },
+        "scouts": {
+          "title": "Monitora scout desde hace seis años.",
+          "text": "Ahora coordino una de las secciones de mi grupo: planificación, trabajo en equipo y trato con niños y familias cada semana."
+        },
+        "versatile": {
+          "title": "Del 3D y los videojuegos a la web.",
+          "text": "Vengo de la animación 3D y el desarrollo de videojuegos, así que aprendo herramientas nuevas rápido y cuido los detalles que la gente nota."
+        }
       }
     },
     "contact": {
       "title": "Hablemos",
-      "text": "Busco mi primer puesto a jornada completa como desarrolladora web. Si crees que puedo encajar en tu equipo, me encantará saber de ti."
+      "text": "Busco mi primer puesto a jornada completa como desarrolladora web, en remoto o presencial. Si crees que puedo encajar en tu equipo, me encantará saber de ti."
+    },
+    "experience": {
+      "eyebrow": "Trayectoria",
+      "title": "Experiencia y formación",
+      "work": "Experiencia",
+      "education": "Formación"
     }
   },
   "footer": {
     "builtWith": "Hecha con Nuxt y Tailwind CSS"
+  },
+  "experience": {
+    "appian": {
+      "period": "may – jul 2026",
+      "role": "Bootcamp de Appian (trainee)",
+      "place": "STEMDO · Huelva (híbrido)",
+      "summary": "Formación orientada a la certificación. Desarrollé varias aplicaciones de gestión, con permisos e interfaces, en trabajo individual y en grupo."
+    },
+    "internship": {
+      "period": "feb – may 2026",
+      "role": "Desarrolladora web (prácticas de FP dual)",
+      "place": "STEMDO · Huelva (híbrido)",
+      "summary": "Web interna de gamificación de cursos con Vue y NestJS. Coordiné, junto a otro compañero, a un equipo de siete con Scrum y Kanban, y di una formación de Obsidian a toda la empresa."
+    },
+    "daw": {
+      "period": "2026",
+      "role": "Técnico Superior en Desarrollo de Aplicaciones Web (DAW)",
+      "place": "IES San Sebastián",
+      "summary": "Mejor expediente de Informática del centro. Proyecto final: Geckard."
+    },
+    "gamedev": {
+      "period": "2023 – 2024",
+      "role": "Curso de Especialización en Desarrollo de Videojuegos y Realidad Virtual",
+      "place": "IES San Sebastián",
+      "summary": "Proyecto final en grupo: Don't Steal Our King, como líder del equipo y perfil híbrido (arte y programación)."
+    },
+    "animation": {
+      "period": "2019 – 2022",
+      "role": "Técnico Superior en Animaciones 3D, Juegos y Entornos Interactivos",
+      "place": "",
+      "summary": "Modelado y animación 3D y entornos interactivos."
+    }
   }
 }

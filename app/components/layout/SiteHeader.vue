@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const sections = ['projects', 'about', 'contact'] as const
+const sections = ['projects', 'experience', 'about', 'contact'] as const
 </script>
 
 <template>

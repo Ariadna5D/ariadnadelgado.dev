@@ -8,21 +8,45 @@ const skillGroups: { key: string; items: Tech[] }[] = [
   { key: 'databases', items: ['postgresql', 'mysql', 'mongodb'] },
   { key: 'tools', items: ['docker', 'git', 'githubactions'] },
 ]
+
+// Facts to skim: bold title + one sentence. Texts live in i18n.
+const highlights = [
+  { key: 'geckard', icon: 'lucide:rocket' },
+  { key: 'team', icon: 'lucide:users' },
+  { key: 'jam', icon: 'lucide:gamepad-2' },
+  { key: 'scouts', icon: 'lucide:tent' },
+  { key: 'versatile', icon: 'lucide:shapes' },
+]
 </script>
 
 <template>
-  <section id="about" class="scroll-mt-20 border-t border-surface-200">
+  <section id="about" class="scroll-mt-20 border-t border-surface-200 bg-white">
     <div class="mx-auto grid max-w-5xl gap-12 px-6 py-24 lg:grid-cols-5">
       <div class="lg:col-span-3">
         <SectionsSectionHeading
           :eyebrow="$t('sections.about.eyebrow')"
           :title="$t('sections.about.title')"
         />
-        <div class="mt-6 space-y-4 text-lg leading-relaxed text-surface-700">
-          <p>{{ $t('sections.about.p1') }}</p>
-          <p>{{ $t('sections.about.p2') }}</p>
-          <p>{{ $t('sections.about.p3') }}</p>
-        </div>
+        <p class="mt-6 text-lg leading-relaxed text-surface-700">
+          {{ $t('sections.about.intro') }}
+        </p>
+
+        <ul class="mt-8 space-y-5">
+          <li v-for="item in highlights" :key="item.key" class="flex gap-4">
+            <span
+              class="grid size-10 shrink-0 place-items-center rounded-xl bg-primary-50 text-primary-600"
+              aria-hidden="true"
+            >
+              <Icon :name="item.icon" class="size-5" />
+            </span>
+            <p class="leading-relaxed text-surface-700">
+              <strong class="font-semibold text-surface-950">
+                {{ $t(`sections.about.highlights.${item.key}.title`) }}
+              </strong>
+              {{ $t(`sections.about.highlights.${item.key}.text`) }}
+            </p>
+          </li>
+        </ul>
       </div>
 
       <div class="space-y-6 lg:col-span-2">

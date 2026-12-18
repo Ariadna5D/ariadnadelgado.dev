@@ -9,6 +9,7 @@ const otherProjects: typeof projects = projects.filter((project) => project.feat
   <div>
     <SectionsHeroSection />
     <SectionsProjectsSection :featured="featuredProjects" :others="otherProjects" />
+    <SectionsExperienceSection />
     <SectionsAboutSection />
     <SectionsContactSection />
   </div>

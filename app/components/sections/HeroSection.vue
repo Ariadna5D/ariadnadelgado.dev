@@ -22,11 +22,6 @@ import { profile } from '~/data/profile'
       {{ $t('hero.summary') }}
     </p>
 
-    <p class="mt-4 flex items-center gap-1.5 text-sm text-surface-600">
-      <Icon name="lucide:map-pin" class="size-4" aria-hidden="true" />
-      {{ $t('hero.location') }}
-    </p>
-
     <div class="mt-10 flex flex-wrap items-center gap-3">
       <a
         href="#projects"

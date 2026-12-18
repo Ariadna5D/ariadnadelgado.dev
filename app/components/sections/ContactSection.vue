@@ -5,7 +5,7 @@ import { profile } from '~/data/profile'
 <template>
   <section id="contact" class="scroll-mt-20 border-t border-surface-200">
     <div class="mx-auto max-w-5xl px-6 py-24">
-      <div class="rounded-3xl bg-primary-950 px-8 py-14 text-center sm:px-16">
+      <div class="reveal rounded-3xl bg-primary-950 px-8 py-14 text-center sm:px-16">
         <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">
           {{ $t('sections.contact.title') }}
         </h2>

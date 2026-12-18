@@ -24,11 +24,6 @@
       "summary": "Red social hecha con Laravel: registro e inicio de sesión, perfil con avatar, publicaciones, likes y comentarios, con permisos por roles.",
       "imageAlt": "Muro de la red social con publicaciones, likes y comentarios"
     },
-    "brujula": {
-      "title": "Brújula",
-      "summary": "App de gestión para un grupo scout: secciones, actividades y campamentos para los responsables, e inscripciones, autorizaciones y pagos para las familias. En desarrollo.",
-      "imageAlt": "Diagrama de la base de datos de Brújula"
-    },
     "onubhiking": {
       "title": "OnubHiking",
       "summary": "SPA con rutas de senderismo de Huelva, en español e inglés. Proyecto de aprendizaje.",

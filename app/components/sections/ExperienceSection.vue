@@ -28,7 +28,7 @@ const groups: { kind: TimelineKind; icon: string }[] = [
             <li
               v-for="item in timeline.filter((i) => i.kind === group.kind)"
               :key="item.id"
-              class="relative"
+              class="reveal relative"
             >
               <span
                 class="absolute top-1.5 -left-[31px] size-3 rounded-full border-2 border-surface-50 bg-primary-500"

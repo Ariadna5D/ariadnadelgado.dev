@@ -7,7 +7,7 @@ defineProps<{
 </script>
 
 <template>
-  <div class="max-w-2xl">
+  <div class="reveal max-w-2xl">
     <p
       v-if="eyebrow"
       class="mb-2 flex items-center gap-2 font-mono text-xs font-medium tracking-widest text-primary-700 uppercase"

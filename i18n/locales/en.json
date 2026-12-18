@@ -24,11 +24,6 @@
       "summary": "Social network built with Laravel: sign-up and login, profiles with avatar, posts, likes and comments, with role-based permissions.",
       "imageAlt": "Social network feed with posts, likes and comments"
     },
-    "brujula": {
-      "title": "Brújula",
-      "summary": "Management app for a scout group: sections, activities and camps for leaders, and sign-ups, permissions and payments for families. In progress.",
-      "imageAlt": "Database diagram of the Brújula app"
-    },
     "onubhiking": {
       "title": "OnubHiking",
       "summary": "Single-page app with hiking routes in Huelva, in Spanish and English. A learning project.",

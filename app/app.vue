@@ -9,7 +9,8 @@ useHead(() => ({
 </script>
 
 <template>
-  <div id="top" class="min-h-screen bg-surface-50 text-surface-900 antialiased">
+  <div id="top" class="relative isolate min-h-screen bg-surface-50 text-surface-900 antialiased">
+    <LayoutSiteBackground />
     <NuxtRouteAnnouncer />
     <LayoutSiteHeader />
     <main>

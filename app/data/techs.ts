@@ -18,4 +18,6 @@ export const techs: Record<Tech, { label: string; icon: string }> = {
   python: { label: 'Python', icon: 'simple-icons:python' },
   django: { label: 'Django', icon: 'simple-icons:django' },
   unreal: { label: 'Unreal Engine', icon: 'simple-icons:unrealengine' },
+  git: { label: 'Git', icon: 'simple-icons:git' },
+  githubactions: { label: 'GitHub Actions', icon: 'simple-icons:githubactions' },
 }

@@ -51,6 +51,108 @@
     }
   },
   "a11y": {
-    "languageSwitcher": "Change language"
+    "languageSwitcher": "Change language",
+    "mainNav": "Main navigation"
+  },
+  "nav": {
+    "projects": "Projects",
+    "experience": "Experience",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "status": "Available for work",
+    "greeting": "Hi, I'm",
+    "role": "Junior full-stack web developer",
+    "summary": "I build web apps end to end with Vue, React, NestJS and TypeScript: from the database design to the interface people use.",
+    "ctaProjects": "See my projects",
+    "ctaContact": "Get in touch"
+  },
+  "sections": {
+    "projects": {
+      "eyebrow": "Work",
+      "featuredTitle": "Featured projects",
+      "featuredIntro": "The projects that best show how I work, from the backend to the interface.",
+      "othersTitle": "Other projects",
+      "othersIntro": "Smaller apps, tools and experiments from my training."
+    },
+    "about": {
+      "eyebrow": "About me",
+      "title": "A bit about me",
+      "skills": {
+        "frontend": "Frontend",
+        "backend": "Backend",
+        "databases": "Databases",
+        "tools": "Tools"
+      },
+      "intro": "I'm a junior full-stack developer. I like taking an idea from the database to the screen, and working with a team to get it there.",
+      "highlights": {
+        "geckard": {
+          "title": "Built a full-stack app on my own.",
+          "text": "Geckard, my final project: a kanban board with real-time updates, roles and permissions, and Stripe payments. I graduated with the best Computer Science record at my school."
+        },
+        "team": {
+          "title": "Co-led a team of seven developers.",
+          "text": "We built an internal course gamification site with Vue and NestJS. I organised the meetings, estimated tasks and kept Scrum and Kanban going."
+        },
+        "jam": {
+          "title": "Led two game development teams.",
+          "text": "I coordinated Don't Steal Our King, the final group project of my game development course, and my team at Global Game Jam 2024 (MálagaJam), working on both art and code."
+        },
+        "scouts": {
+          "title": "Scout leader for six years.",
+          "text": "I now coordinate one of the sections of my scout group: planning, teamwork and dealing with kids and families every week."
+        },
+        "versatile": {
+          "title": "From 3D and games to the web.",
+          "text": "I come from 3D animation and game development, so I pick up new tools fast and care about the details people notice."
+        }
+      }
+    },
+    "contact": {
+      "title": "Let's talk",
+      "text": "I'm looking for my first full-time role as a web developer, remote or on-site. If you think I could fit in your team, I'd love to hear from you."
+    },
+    "experience": {
+      "eyebrow": "Path",
+      "title": "Experience and education",
+      "work": "Experience",
+      "education": "Education"
+    }
+  },
+  "footer": {
+    "builtWith": "Built with Nuxt and Tailwind CSS"
+  },
+  "experience": {
+    "appian": {
+      "period": "May – Jul 2026",
+      "role": "Appian Bootcamp (trainee)",
+      "place": "STEMDO · Huelva (hybrid)",
+      "summary": "Certification-focused training. I built several business apps with permissions and interfaces, both on my own and in a team."
+    },
+    "internship": {
+      "period": "Feb – May 2026",
+      "role": "Web developer (dual vocational internship)",
+      "place": "STEMDO · Huelva (hybrid)",
+      "summary": "Internal course gamification site with Vue and NestJS. I co-led a team of seven with Scrum and Kanban, and gave an Obsidian workshop to the whole company."
+    },
+    "daw": {
+      "period": "2026",
+      "role": "Higher Technician in Web Application Development (DAW)",
+      "place": "IES San Sebastián",
+      "summary": "Best Computer Science record at the school. Final project: Geckard."
+    },
+    "gamedev": {
+      "period": "2023 – 2024",
+      "role": "Specialisation in Video Game and Virtual Reality Development",
+      "place": "IES San Sebastián",
+      "summary": "Final group project: Don't Steal Our King, as team lead and hybrid profile (art and programming)."
+    },
+    "animation": {
+      "period": "2019 – 2022",
+      "role": "Higher Technician in 3D Animation, Games and Interactive Environments",
+      "place": "",
+      "summary": "3D modelling, animation and interactive environments."
+    }
   }
 }

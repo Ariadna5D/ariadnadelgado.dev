@@ -16,3 +16,5 @@ export type Tech =
   | 'python'
   | 'django'
   | 'unreal'
+  | 'git'
+  | 'githubactions'

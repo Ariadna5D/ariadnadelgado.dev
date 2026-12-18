@@ -9,8 +9,12 @@ useHead(() => ({
 </script>
 
 <template>
-  <div>
+  <div id="top" class="min-h-screen bg-surface-50 text-surface-900 antialiased">
     <NuxtRouteAnnouncer />
-    <NuxtPage />
+    <LayoutSiteHeader />
+    <main>
+      <NuxtPage />
+    </main>
+    <LayoutSiteFooter />
   </div>
 </template>

@@ -1,47 +1,78 @@
 <script setup lang="ts">
 import { profile } from '~/data/profile'
+
+// One row per way to reach me. "value" is what the visitor reads, so it shows
+// the address or handle instead of a generic "Send email".
+const channels = [
+  {
+    label: 'Email',
+    value: profile.email,
+    href: `mailto:${profile.email}`,
+    icon: 'lucide:mail',
+    external: false,
+  },
+  {
+    label: 'LinkedIn',
+    value: profile.links.linkedin.replace('https://www.linkedin.com/', ''),
+    href: profile.links.linkedin,
+    icon: 'simple-icons:linkedin',
+    external: true,
+  },
+  {
+    label: 'GitHub',
+    value: profile.links.github.replace('https://github.com/', '@'),
+    href: profile.links.github,
+    icon: 'simple-icons:github',
+    external: true,
+  },
+]
 </script>
 
 <template>
   <section id="contact" class="scroll-mt-20 border-t border-surface-200">
-    <div class="mx-auto max-w-5xl px-6 py-24">
-      <div class="reveal rounded-3xl bg-primary-950 px-8 py-14 text-center sm:px-16">
-        <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-          {{ $t('sections.contact.title') }}
-        </h2>
-        <p class="mx-auto mt-4 max-w-xl text-lg text-primary-100">
+    <div class="mx-auto grid max-w-5xl gap-12 px-6 py-24 lg:grid-cols-5 lg:items-center">
+      <div class="lg:col-span-3">
+        <SectionsSectionHeading
+          :eyebrow="$t('sections.contact.eyebrow')"
+          :title="$t('sections.contact.title')"
+        />
+        <p class="reveal mt-6 max-w-xl text-lg leading-relaxed text-surface-700">
           {{ $t('sections.contact.text') }}
         </p>
-
-        <a
-          :href="`mailto:${profile.email}`"
-          class="mt-8 inline-flex items-center gap-2 rounded-lg bg-accent-400 px-6 py-3 font-semibold text-accent-950 transition-colors hover:bg-accent-300"
-        >
-          <Icon name="lucide:mail" class="size-5" aria-hidden="true" />
-          {{ profile.email }}
-        </a>
-
-        <div class="mt-6 flex justify-center gap-4 text-primary-200">
-          <a
-            :href="profile.links.linkedin"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 hover:text-white"
-          >
-            <Icon name="simple-icons:linkedin" class="size-4" aria-hidden="true" />
-            LinkedIn
-          </a>
-          <a
-            :href="profile.links.github"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 hover:text-white"
-          >
-            <Icon name="simple-icons:github" class="size-4" aria-hidden="true" />
-            GitHub
-          </a>
-        </div>
       </div>
+
+      <ul class="space-y-3 lg:col-span-2">
+        <li v-for="channel in channels" :key="channel.label" class="reveal">
+          <a
+            :href="channel.href"
+            :target="channel.external ? '_blank' : undefined"
+            :rel="channel.external ? 'noopener noreferrer' : undefined"
+            class="group flex items-center gap-4 rounded-2xl border border-surface-200 bg-white p-4 transition-colors hover:border-primary-300"
+          >
+            <span
+              class="grid size-11 shrink-0 place-items-center rounded-xl bg-primary-50 text-primary-600 transition-colors group-hover:bg-primary-600 group-hover:text-white"
+              aria-hidden="true"
+            >
+              <Icon :name="channel.icon" class="size-5" />
+            </span>
+
+            <span class="min-w-0 flex-1">
+              <span class="block font-mono text-xs font-medium text-surface-600">
+                {{ channel.label }}
+              </span>
+              <span class="block truncate font-semibold text-surface-950">
+                {{ channel.value }}
+              </span>
+            </span>
+
+            <Icon
+              name="lucide:arrow-up-right"
+              class="size-5 shrink-0 text-surface-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-primary-600"
+              aria-hidden="true"
+            />
+          </a>
+        </li>
+      </ul>
     </div>
   </section>
 </template>

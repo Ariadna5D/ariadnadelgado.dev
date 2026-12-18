@@ -11,3 +11,8 @@ export type Tech =
   | 'tailwindcss'
   | 'docker'
   | 'mongodb'
+  | 'php'
+  | 'laravel'
+  | 'python'
+  | 'django'
+  | 'unreal'

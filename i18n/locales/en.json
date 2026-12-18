@@ -76,7 +76,7 @@
     "status": "Available for work",
     "greeting": "Hi, I'm",
     "role": "Junior full-stack web developer",
-    "summary": "I build web apps end to end with Vue, React, NestJS and TypeScript: from the database design to the interface people use.",
+    "summary": "I build web apps end to end with Vue, React, NestJS and TypeScript: from database design to the user interface.",
     "ctaProjects": "See my projects",
     "ctaContact": "Get in touch"
   },
@@ -117,7 +117,7 @@
         },
         "versatile": {
           "title": "From 3D and games to the web.",
-          "text": "I come from 3D animation and game development, so I pick up new tools fast and care about the details people notice."
+          "text": "I come from 3D animation and game development, so I pick up new tools fast and care about the details that make a difference."
         }
       }
     },

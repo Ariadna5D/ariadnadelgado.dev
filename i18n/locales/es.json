@@ -76,7 +76,7 @@
     "status": "Disponible para trabajar",
     "greeting": "Hola, soy",
     "role": "Desarrolladora web full-stack junior",
-    "summary": "Construyo aplicaciones web de principio a fin con Vue, React, NestJS y TypeScript: desde el diseño de la base de datos hasta la interfaz que usa la gente.",
+    "summary": "Construyo aplicaciones web de principio a fin con Vue, React, NestJS y TypeScript: desde el diseño de la base de datos hasta la interfaz de usuario.",
     "ctaProjects": "Ver mis proyectos",
     "ctaContact": "Hablemos"
   },
@@ -117,7 +117,7 @@
         },
         "versatile": {
           "title": "Del 3D y los videojuegos a la web.",
-          "text": "Vengo de la animación 3D y el desarrollo de videojuegos, así que aprendo herramientas nuevas rápido y cuido los detalles que la gente nota."
+          "text": "Vengo de la animación 3D y el desarrollo de videojuegos, así que aprendo herramientas nuevas rápido y cuido los detalles que marcan la diferencia."
         }
       }
     },

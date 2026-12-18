@@ -49,5 +49,8 @@
       "summary": "First-person game prototype made solo in Unreal Engine.",
       "imageAlt": "In-game screenshot of Ruingard"
     }
+  },
+  "a11y": {
+    "languageSwitcher": "Change language"
   }
 }

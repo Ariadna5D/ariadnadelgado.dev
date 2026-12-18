@@ -49,5 +49,8 @@
       "summary": "Prototipo de juego en primera persona hecho en solitario con Unreal Engine.",
       "imageAlt": "Captura del juego Ruingard"
     }
+  },
+  "a11y": {
+    "languageSwitcher": "Cambiar idioma"
   }
 }

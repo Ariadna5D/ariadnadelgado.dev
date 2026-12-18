@@ -12,7 +12,13 @@
     "geckard": {
       "title": "Geckard",
       "summary": "Una plataforma kanban para gestionar todos tus proyectos de un vistazo: tableros Scrum, gestión de tareas, puntos de esfuerzo y mucho más.",
-      "imageAlt": "Tablero kanban de Geckard con tarjetas de tareas organizadas en columnas"
+      "imageAlt": "Tablero kanban de Geckard con tarjetas de tareas organizadas en columnas",
+      "highlights": {
+        "realtime": "Notificaciones en tiempo real con Socket.IO y tableros que se actualizan solos.",
+        "roles": "Roles y permisos, con invitaciones al equipo.",
+        "payments": "Planes de pago con Stripe.",
+        "deployed": "Con Docker y desplegada en mi propio servidor."
+      }
     },
     "veterinaria": {
       "title": "Clínica veterinaria",
@@ -49,7 +55,10 @@
     "languageSwitcher": "Cambiar idioma",
     "mainNav": "Navegación principal",
     "openMenu": "Abrir menú",
-    "closeMenu": "Cerrar menú"
+    "closeMenu": "Cerrar menú",
+    "browserFrame": "Vista previa de {name}",
+    "demoOf": "Demo en vivo de {name}",
+    "codeOf": "Código de {name}"
   },
   "nav": {
     "projects": "Proyectos",
@@ -86,7 +95,7 @@
       "highlights": {
         "geckard": {
           "title": "He hecho sola una app full-stack.",
-          "text": "Geckard, mi proyecto final: un tablero kanban con tiempo real, roles y permisos, y pagos con Stripe. Me titulé con el mejor expediente de Informática de mi centro."
+          "text": "Geckard, mi proyecto final: un tablero kanban con notificaciones en tiempo real, roles y permisos, y pagos con Stripe. Me titulé con el mejor expediente de Informática de mi centro."
         },
         "team": {
           "title": "He coordinado un equipo de siete personas.",

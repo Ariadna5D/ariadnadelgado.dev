@@ -42,13 +42,13 @@ import { profile } from '~/data/profile'
         {{ $t('hero.ctaContact') }}
       </a>
 
-      <div class="flex items-center gap-1 sm:ml-2">
+      <div class="flex items-center gap-3">
         <a
           :href="profile.links.github"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="GitHub"
-          class="grid size-10 place-items-center rounded-lg text-surface-700 transition-colors hover:bg-surface-100 hover:text-surface-950"
+          class="grid size-11 place-items-center rounded-lg border-2 border-surface-200 bg-white text-surface-700 transition-colors hover:border-primary-600 hover:text-primary-700"
         >
           <Icon name="simple-icons:github" class="size-5" aria-hidden="true" />
         </a>
@@ -57,7 +57,7 @@ import { profile } from '~/data/profile'
           target="_blank"
           rel="noopener noreferrer"
           aria-label="LinkedIn"
-          class="grid size-10 place-items-center rounded-lg text-surface-700 transition-colors hover:bg-surface-100 hover:text-surface-950"
+          class="grid size-11 place-items-center rounded-lg border-2 border-surface-200 bg-white text-surface-700 transition-colors hover:border-primary-600 hover:text-primary-700"
         >
           <Icon name="simple-icons:linkedin" class="size-5" aria-hidden="true" />
         </a>

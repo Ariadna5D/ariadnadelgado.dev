@@ -11,10 +11,17 @@ export const projects: Project[] = [
       demo: 'https://geckard.ariadnadelgado.dev',
       repo: 'https://github.com/Ariadna5D/Geckard_Kanban',
     },
+    media: {
+      poster: '/projects/geckard.webp',
+      videos: ['/projects/geckard.webm', '/projects/geckard.mp4'],
+    },
+    highlights: ['realtime', 'roles', 'payments', 'deployed'],
   },
+
+  // Others
   {
     id: 'veterinaria',
-    featured: true,
+    featured: false,
     tags: ['live', 'open-source'],
     stack: ['vue', 'javascript'],
     links: {
@@ -24,15 +31,13 @@ export const projects: Project[] = [
   },
   {
     id: 'redsocial',
-    featured: true,
+    featured: false,
     tags: ['open-source'],
     stack: ['php', 'laravel', 'mysql', 'tailwindcss'],
     links: {
       repo: 'https://github.com/Ariadna5D/RedSocial_Laravel',
     },
   },
-
-  // Others
   {
     id: 'onubhiking',
     featured: false,

@@ -14,7 +14,7 @@ const tagStyles: Record<ProjectTag, string> = {
 </script>
 
 <template>
-  <article class="overflow-hidden rounded-2xl border border-surface-200 bg-white">
+  <article class="reveal-card overflow-hidden rounded-2xl border border-surface-200 bg-white">
     <div class="space-y-4 p-6">
       <ul class="flex flex-wrap gap-2">
         <li

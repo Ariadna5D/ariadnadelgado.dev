@@ -20,7 +20,7 @@ const highlights = [
 </script>
 
 <template>
-  <section id="about" class="scroll-mt-20 border-t border-surface-200 bg-white">
+  <section id="about" class="scroll-mt-20 border-t border-surface-200 bg-white/60">
     <div class="mx-auto grid max-w-5xl gap-12 px-6 py-24 lg:grid-cols-5">
       <div class="lg:col-span-3">
         <SectionsSectionHeading
@@ -32,7 +32,7 @@ const highlights = [
         </p>
 
         <ul class="mt-8 space-y-5">
-          <li v-for="item in highlights" :key="item.key" class="flex gap-4">
+          <li v-for="item in highlights" :key="item.key" class="reveal flex gap-4">
             <span
               class="grid size-10 shrink-0 place-items-center rounded-xl bg-primary-50 text-primary-600"
               aria-hidden="true"

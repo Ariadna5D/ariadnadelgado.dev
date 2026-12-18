@@ -8,7 +8,7 @@ defineProps<{
 </script>
 
 <template>
-  <section id="projects" class="scroll-mt-20 border-t border-surface-200 bg-white">
+  <section id="projects" class="scroll-mt-20 border-t border-surface-200 bg-white/60">
     <div class="mx-auto max-w-5xl px-6 py-24">
       <SectionsSectionHeading
         :eyebrow="$t('sections.projects.eyebrow')"
@@ -17,7 +17,12 @@ defineProps<{
       />
 
       <div class="mt-12 grid gap-6 md:grid-cols-2">
-        <ProjectCard v-for="project in featured" :key="project.id" :project="project" />
+        <ProjectCard
+          v-for="(project, index) in featured"
+          :key="project.id"
+          :project="project"
+          :style="{ '--stagger': index % 2 }"
+        />
       </div>
 
       <template v-if="others.length">
@@ -27,7 +32,12 @@ defineProps<{
         <p class="mt-2 text-surface-700">{{ $t('sections.projects.othersIntro') }}</p>
 
         <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          <ProjectCard v-for="project in others" :key="project.id" :project="project" />
+          <ProjectCard
+            v-for="(project, index) in others"
+            :key="project.id"
+            :project="project"
+            :style="{ '--stagger': index % 3 }"
+          />
         </div>
       </template>
     </div>

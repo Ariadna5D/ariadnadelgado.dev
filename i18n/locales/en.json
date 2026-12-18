@@ -12,7 +12,13 @@
     "geckard": {
       "title": "Geckard",
       "summary": "A kanban platform to manage all your projects at a glance: Scrum boards, task management, story points and much more.",
-      "imageAlt": "Geckard kanban board with task cards organised in columns"
+      "imageAlt": "Geckard kanban board with task cards organised in columns",
+      "highlights": {
+        "realtime": "Real-time notifications with Socket.IO, and boards that refresh on their own.",
+        "roles": "Roles and permissions, with team invitations.",
+        "payments": "Paid plans with Stripe payments.",
+        "deployed": "Dockerised and deployed on my own server."
+      }
     },
     "veterinaria": {
       "title": "Veterinary Clinic",
@@ -49,7 +55,10 @@
     "languageSwitcher": "Change language",
     "mainNav": "Main navigation",
     "openMenu": "Open menu",
-    "closeMenu": "Close menu"
+    "closeMenu": "Close menu",
+    "browserFrame": "Preview of {name}",
+    "demoOf": "Live demo of {name}",
+    "codeOf": "Source code of {name}"
   },
   "nav": {
     "projects": "Projects",
@@ -86,7 +95,7 @@
       "highlights": {
         "geckard": {
           "title": "Built a full-stack app on my own.",
-          "text": "Geckard, my final project: a kanban board with real-time updates, roles and permissions, and Stripe payments. I graduated with the best Computer Science record at my school."
+          "text": "Geckard, my final project: a kanban board with real-time notifications, roles and permissions, and Stripe payments. I graduated with the best Computer Science record at my school."
         },
         "team": {
           "title": "Co-led a team of seven developers.",

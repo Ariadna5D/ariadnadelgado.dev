@@ -1,16 +1,15 @@
-## What changes
+## What this changes
 
-<!-- One or two sentences -->
+<!-- In plain words: what can someone see or do now that they couldn't before? -->
 
 ## Why
 
-<!-- Task, problem or decision (link the ADR if there is one) -->
+<!-- The problem it solves or the decision behind it -->
 
-## How I tested it
+## How I checked it
 
-- [ ] Automated tests
-- [ ] Manually: ...
+<!-- What you opened, clicked or ran to make sure it works -->
 
 ## Screenshots
 
-<!-- If something visual changes -->
+<!-- Before and after, if something looks different -->

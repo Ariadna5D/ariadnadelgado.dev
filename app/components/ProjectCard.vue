@@ -23,11 +23,15 @@ const tagStyles: Record<ProjectTag, string> = {
           :class="tagStyles[tag]"
           class="rounded px-2 py-0.5 text-xs font-semibold uppercase"
         >
-          {{ tag }}
+          {{ $t(`tags.${tag}`) }}
         </li>
       </ul>
 
-      <h3 class="text-2xl font-semibold text-surface-950">{{ project.id }}</h3>
+      <h3 class="text-2xl font-semibold text-surface-950">
+        {{ $t(`projects.${project.id}.title`) }}
+      </h3>
+
+      <p class="text-surface-700">{{ $t(`projects.${project.id}.summary`) }}</p>
 
       <ul class="flex flex-wrap gap-2" aria-label="Stack">
         <li
@@ -48,7 +52,7 @@ const tagStyles: Record<ProjectTag, string> = {
           rel="noopener noreferrer"
           class="inline-flex items-center gap-2 rounded-lg bg-primary-600 px-4 py-2 font-semibold text-white hover:bg-primary-700"
         >
-          Demo
+          {{ $t('actions.demo') }}
           <Icon name="lucide:external-link" class="size-4" aria-hidden="true" />
         </a>
         <a
@@ -59,7 +63,7 @@ const tagStyles: Record<ProjectTag, string> = {
           class="inline-flex items-center gap-2 rounded-lg border-2 border-primary-600 px-4 py-2 font-semibold text-primary-700 hover:bg-primary-50"
         >
           <Icon name="simple-icons:github" class="size-4" aria-hidden="true" />
-          Code
+          {{ $t('actions.code') }}
         </a>
       </div>
     </div>

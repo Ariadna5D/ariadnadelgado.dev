@@ -1,4 +1,13 @@
 {
+  "tags": {
+    "live": "Online",
+    "in-progress": "En desarrollo",
+    "open-source": "Código abierto"
+  },
+  "actions": {
+    "demo": "Demo",
+    "code": "Código"
+  },
   "projects": {
     "geckard": {
       "title": "Geckard",

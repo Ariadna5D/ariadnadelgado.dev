@@ -51,6 +51,50 @@
     }
   },
   "a11y": {
-    "languageSwitcher": "Cambiar idioma"
+    "languageSwitcher": "Cambiar idioma",
+    "mainNav": "Navegación principal"
+  },
+  "nav": {
+    "projects": "Proyectos",
+    "about": "Sobre mí",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "status": "Disponible · remoto o Sevilla",
+    "greeting": "Hola, soy",
+    "role": "Desarrolladora web full-stack junior",
+    "summary": "Construyo aplicaciones web de principio a fin con Vue, React, NestJS y TypeScript: desde el diseño de la base de datos hasta la interfaz que usa la gente.",
+    "location": "Huelva, España",
+    "ctaProjects": "Ver mis proyectos",
+    "ctaContact": "Hablemos"
+  },
+  "sections": {
+    "projects": {
+      "eyebrow": "Trabajo",
+      "featuredTitle": "Proyectos destacados",
+      "featuredIntro": "Los proyectos que mejor muestran cómo trabajo, del backend a la interfaz.",
+      "othersTitle": "Otros proyectos",
+      "othersIntro": "Apps más pequeñas, herramientas y experimentos de mi formación."
+    },
+    "about": {
+      "eyebrow": "Sobre mí",
+      "title": "Un poco sobre mí",
+      "p1": "Me titulé en Desarrollo de Aplicaciones Web (DAW) con el mejor expediente de Informática del IES San Sebastián. Como proyecto final hice sola Geckard: un tablero kanban con actualizaciones en tiempo real, roles y pagos con Stripe.",
+      "p2": "En mis prácticas en STEMDO coordiné, junto a otro compañero, a un equipo de siete personas que desarrolló con Vue y NestJS una web interna de gamificación de cursos, con Scrum y Kanban.",
+      "p3": "Antes del desarrollo web estudié animación 3D y desarrollo de videojuegos, así que me importa cómo se ven y se sienten las cosas. Además, soy monitora scout voluntaria desde hace seis años.",
+      "skills": {
+        "frontend": "Frontend",
+        "backend": "Backend",
+        "databases": "Bases de datos",
+        "tools": "Herramientas"
+      }
+    },
+    "contact": {
+      "title": "Hablemos",
+      "text": "Busco mi primer puesto a jornada completa como desarrolladora web. Si crees que puedo encajar en tu equipo, me encantará saber de ti."
+    }
+  },
+  "footer": {
+    "builtWith": "Hecha con Nuxt y Tailwind CSS"
   }
 }

@@ -12,6 +12,7 @@ const availableLocales = computed(() => locales.value.filter((l) => l.code !== l
       :key="l.code"
       :to="switchLocalePath(l.code)"
       :lang="l.language"
+      class="rounded-full border border-surface-300 px-3 py-1 text-sm font-medium text-surface-700 transition-colors hover:border-primary-400 hover:text-primary-700"
     >
       {{ l.name }}
     </NuxtLink>

@@ -46,3 +46,9 @@
   --color-surface-900: #201b2a;
   --color-surface-950: #150f1e;
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}

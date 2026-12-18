@@ -21,13 +21,13 @@ const tagStyles: Record<ProjectTag, string> = {
           v-for="tag in project.tags"
           :key="tag"
           :class="tagStyles[tag]"
-          class="rounded px-2 py-0.5 text-xs font-semibold uppercase"
+          class="rounded px-2 py-0.5 font-mono text-[11px] font-medium tracking-wide uppercase"
         >
           {{ $t(`tags.${tag}`) }}
         </li>
       </ul>
 
-      <h3 class="text-2xl font-semibold text-surface-950">
+      <h3 class="text-2xl font-semibold tracking-tight text-surface-950">
         {{ $t(`projects.${project.id}.title`) }}
       </h3>
 

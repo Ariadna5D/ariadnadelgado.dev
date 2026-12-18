@@ -5,13 +5,13 @@ import { profile } from '~/data/profile'
 <template>
   <section class="mx-auto max-w-5xl px-6 pt-20 pb-24 sm:pt-28 sm:pb-32">
     <p
-      class="inline-flex items-center gap-2 rounded-full border border-accent-200 bg-accent-50 px-3 py-1 text-sm font-medium text-accent-900"
+      class="inline-flex items-center gap-2 rounded-full border border-accent-200 bg-accent-50 px-3 py-1 font-mono text-xs font-medium text-accent-900"
     >
       <span class="size-2 rounded-full bg-accent-400" aria-hidden="true" />
       {{ $t('hero.status') }}
     </p>
 
-    <h1 class="mt-6 text-4xl font-bold tracking-tight text-surface-950 sm:text-6xl">
+    <h1 class="mt-6 text-5xl font-semibold tracking-tighter text-surface-950 sm:text-7xl">
       {{ $t('hero.greeting') }}
       <span class="text-primary-600">{{ profile.name }}</span>
     </h1>

@@ -1,6 +1,12 @@
+<script setup lang="ts">
+import { projects } from '~/data/projects'
+</script>
+
 <template>
   <div>
     <NuxtRouteAnnouncer />
-    <h1 class="m-8 rounded-xl bg-primary-400 p-6 text-white">Hola</h1>
+    <main class="mx-auto max-w-3xl space-y-6 p-8">
+      <ProjectCard v-for="project in projects" :key="project.id" :project="project" />
+    </main>
   </div>
 </template>

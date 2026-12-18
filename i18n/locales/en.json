@@ -1,0 +1,44 @@
+{
+  "projects": {
+    "geckard": {
+      "title": "Geckard",
+      "summary": "A kanban platform to manage all your projects at a glance: Scrum boards, task management, story points and much more.",
+      "imageAlt": "Geckard kanban board with task cards organised in columns"
+    },
+    "veterinaria": {
+      "title": "Veterinary Clinic",
+      "summary": "Single-page app to manage a veterinary clinic: patients, interactive statistics and two languages. Demo data only.",
+      "imageAlt": "Dashboard of the veterinary app showing the statistics charts"
+    },
+    "redsocial": {
+      "title": "Social Network",
+      "summary": "Social network built with Laravel: sign-up and login, profiles with avatar, posts, likes and comments, with role-based permissions.",
+      "imageAlt": "Social network feed with posts, likes and comments"
+    },
+    "brujula": {
+      "title": "Brújula",
+      "summary": "Management app for a scout group: sections, activities and camps for leaders, and sign-ups, permissions and payments for families. In progress.",
+      "imageAlt": "Database diagram of the Brújula app"
+    },
+    "onubhiking": {
+      "title": "OnubHiking",
+      "summary": "Single-page app with hiking routes in Huelva, in Spanish and English. A learning project.",
+      "imageAlt": "OnubHiking home page with a list of hiking routes"
+    },
+    "taskmaster": {
+      "title": "TaskMaster",
+      "summary": "To-do web app built with Django: sign-up and login, task CRUD, search and filter by status, with server-side validation.",
+      "imageAlt": "TaskMaster task list with status filters"
+    },
+    "repomanager": {
+      "title": "Git RepoManager",
+      "summary": "Python command-line tool to pull and push several Git repositories at once.",
+      "imageAlt": "RepoManager menu in the terminal"
+    },
+    "ruingard": {
+      "title": "Ruingard",
+      "summary": "First-person game prototype made solo in Unreal Engine.",
+      "imageAlt": "In-game screenshot of Ruingard"
+    }
+  }
+}

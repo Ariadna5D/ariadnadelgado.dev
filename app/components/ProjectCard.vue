@@ -50,7 +50,7 @@ const host = (url: string) => new URL(url).host
         <!-- Video when motion is fine; the still image when the visitor prefers less motion -->
         <video
           v-if="project.media.videos?.length"
-          class="block aspect-[1280/802] w-full object-cover object-left-top motion-reduce:hidden"
+          class="block aspect-1280/802 w-full object-cover object-top-left motion-reduce:hidden"
           :poster="project.media.poster"
           :aria-label="$t(`projects.${project.id}.imageAlt`)"
           autoplay
@@ -70,7 +70,7 @@ const host = (url: string) => new URL(url).host
           :src="project.media.poster"
           :alt="$t(`projects.${project.id}.imageAlt`)"
           :class="project.media.videos?.length ? 'hidden motion-reduce:block' : 'block'"
-          class="aspect-[1280/802] w-full object-cover object-left-top"
+          class="aspect-1280/802 w-full object-cover object-top-left"
           width="1280"
           height="802"
           loading="lazy"

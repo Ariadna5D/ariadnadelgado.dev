@@ -6,6 +6,16 @@ useHead(() => ({
   link: head.value.link,
   meta: head.value.meta,
 }))
+
+const { t, locale } = useI18n()
+
+useSeoMeta({
+  title: () => t('seo.title'),
+  description: () => t('seo.description'),
+  ogTitle: () => t('seo.title'),
+  ogDescription: () => t('seo.description'),
+  ogImage: () => `https://ariadnadelgado.dev/og-${locale.value}.png`,
+})
 </script>
 
 <template>

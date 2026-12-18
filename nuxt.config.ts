@@ -5,6 +5,15 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
   css: ['~/assets/css/main.css'],
+  app: {
+    head: {
+      link: [
+        { rel: 'icon', href: '/favicon.ico', sizes: '48x48' },
+        { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
+      ],
+      meta: [{ name: 'theme-color', content: '#8542e7' }],
+    },
+  },
   vite: {
     plugins: [tailwindcss()],
   },
@@ -12,6 +21,8 @@ export default defineNuxtConfig({
     typeCheck: 'build',
   },
   i18n: {
+    // Used to link each page to its other-language version
+    baseUrl: 'https://ariadnadelgado.dev',
     defaultLocale: 'en',
     strategy: 'prefix_except_default',
     locales: [

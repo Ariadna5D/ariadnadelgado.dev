@@ -1,0 +1,56 @@
+{
+  "tags": {
+    "live": "Online",
+    "in-progress": "En desarrollo",
+    "open-source": "Código abierto"
+  },
+  "actions": {
+    "demo": "Demo",
+    "code": "Código"
+  },
+  "projects": {
+    "geckard": {
+      "title": "Geckard",
+      "summary": "Una plataforma kanban para gestionar todos tus proyectos de un vistazo: tableros Scrum, gestión de tareas, puntos de esfuerzo y mucho más.",
+      "imageAlt": "Tablero kanban de Geckard con tarjetas de tareas organizadas en columnas"
+    },
+    "veterinaria": {
+      "title": "Clínica veterinaria",
+      "summary": "SPA para gestionar una clínica veterinaria: pacientes, estadísticas interactivas y dos idiomas. Con datos de demostración.",
+      "imageAlt": "Panel de la app veterinaria con las gráficas de estadísticas"
+    },
+    "redsocial": {
+      "title": "Red social",
+      "summary": "Red social hecha con Laravel: registro e inicio de sesión, perfil con avatar, publicaciones, likes y comentarios, con permisos por roles.",
+      "imageAlt": "Muro de la red social con publicaciones, likes y comentarios"
+    },
+    "brujula": {
+      "title": "Brújula",
+      "summary": "App de gestión para un grupo scout: secciones, actividades y campamentos para los responsables, e inscripciones, autorizaciones y pagos para las familias. En desarrollo.",
+      "imageAlt": "Diagrama de la base de datos de Brújula"
+    },
+    "onubhiking": {
+      "title": "OnubHiking",
+      "summary": "SPA con rutas de senderismo de Huelva, en español e inglés. Proyecto de aprendizaje.",
+      "imageAlt": "Página de inicio de OnubHiking con la lista de rutas"
+    },
+    "taskmaster": {
+      "title": "TaskMaster",
+      "summary": "App web de tareas hecha con Django: registro e inicio de sesión, CRUD de tareas, búsqueda y filtro por estado, con validación en el servidor.",
+      "imageAlt": "Lista de tareas de TaskMaster con los filtros de estado"
+    },
+    "repomanager": {
+      "title": "Git RepoManager",
+      "summary": "Herramienta de consola en Python para hacer pull y push de varios repositorios de Git a la vez.",
+      "imageAlt": "Menú de RepoManager en la terminal"
+    },
+    "ruingard": {
+      "title": "Ruingard",
+      "summary": "Prototipo de juego en primera persona hecho en solitario con Unreal Engine.",
+      "imageAlt": "Captura del juego Ruingard"
+    }
+  },
+  "a11y": {
+    "languageSwitcher": "Cambiar idioma"
+  }
+}

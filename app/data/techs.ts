@@ -13,4 +13,9 @@ export const techs: Record<Tech, { label: string; icon: string }> = {
   tailwindcss: { label: 'Tailwind CSS', icon: 'simple-icons:tailwindcss' },
   docker: { label: 'Docker', icon: 'simple-icons:docker' },
   mongodb: { label: 'MongoDB', icon: 'simple-icons:mongodb' },
+  php: { label: 'PHP', icon: 'simple-icons:php' },
+  laravel: { label: 'Laravel', icon: 'simple-icons:laravel' },
+  python: { label: 'Python', icon: 'simple-icons:python' },
+  django: { label: 'Django', icon: 'simple-icons:django' },
+  unreal: { label: 'Unreal Engine', icon: 'simple-icons:unrealengine' },
 }

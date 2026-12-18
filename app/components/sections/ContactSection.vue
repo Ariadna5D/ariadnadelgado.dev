@@ -33,9 +33,9 @@ const channels = [
     <!-- Same width as the other dividers -->
     <div class="mx-auto max-w-6xl border-t border-surface-200">
       <div
-        class="mx-auto grid max-w-5xl grid-cols-1 gap-12 px-6 py-24 lg:grid-cols-5 lg:items-center"
+        class="mx-auto grid max-w-5xl grid-cols-1 gap-12 px-6 py-24 lg:grid-cols-2 lg:items-center"
       >
-        <div class="lg:col-span-3">
+        <div>
           <SectionsSectionHeading
             :eyebrow="$t('sections.contact.eyebrow')"
             :title="$t('sections.contact.title')"
@@ -45,7 +45,7 @@ const channels = [
           </p>
         </div>
 
-        <ul class="space-y-3 lg:col-span-2">
+        <ul class="space-y-3">
           <li v-for="channel in channels" :key="channel.label" class="reveal">
             <a
               :href="channel.href"

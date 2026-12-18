@@ -169,5 +169,12 @@
       "place": "",
       "summary": "3D modelling, animation and interactive environments."
     }
+  },
+  "error": {
+    "notFoundTitle": "This page doesn't exist",
+    "notFoundText": "The link may be wrong, or the page has moved.",
+    "genericTitle": "Something went wrong",
+    "genericText": "It's not you. Please try again in a moment.",
+    "back": "Back to home"
   }
 }

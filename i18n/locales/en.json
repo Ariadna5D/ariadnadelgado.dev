@@ -107,6 +107,7 @@
       }
     },
     "contact": {
+      "eyebrow": "Contact",
       "title": "Let's talk",
       "text": "I'm looking for my first full-time role as a web developer, remote or on-site. If you think I could fit in your team, I'd love to hear from you."
     },
@@ -118,7 +119,9 @@
     }
   },
   "footer": {
-    "builtWith": "Built with Nuxt and Tailwind CSS"
+    "colophon": "Designed and built by me with Nuxt, Tailwind CSS and TypeScript, and deployed on my own server with Dokploy. Text set in Geist.",
+    "source": "View source",
+    "backToTop": "Back to top"
   },
   "experience": {
     "appian": {

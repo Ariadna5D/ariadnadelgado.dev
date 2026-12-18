@@ -107,6 +107,7 @@
       }
     },
     "contact": {
+      "eyebrow": "Contacto",
       "title": "Hablemos",
       "text": "Busco mi primer puesto a jornada completa como desarrolladora web, en remoto o presencial. Si crees que puedo encajar en tu equipo, me encantará saber de ti."
     },
@@ -118,7 +119,9 @@
     }
   },
   "footer": {
-    "builtWith": "Hecha con Nuxt y Tailwind CSS"
+    "colophon": "Diseñada y programada por mí con Nuxt, Tailwind CSS y TypeScript, y desplegada en mi propio servidor con Dokploy. Tipografía Geist.",
+    "source": "Ver el código",
+    "backToTop": "Volver arriba"
   },
   "experience": {
     "appian": {

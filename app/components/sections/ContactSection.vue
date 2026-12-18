@@ -32,7 +32,9 @@ const channels = [
   <section id="contact" class="scroll-mt-20">
     <!-- Same width as the other dividers -->
     <div class="mx-auto max-w-6xl border-t border-surface-200">
-      <div class="mx-auto grid max-w-5xl gap-12 px-6 py-24 lg:grid-cols-5 lg:items-center">
+      <div
+        class="mx-auto grid max-w-5xl grid-cols-1 gap-12 px-6 py-24 lg:grid-cols-5 lg:items-center"
+      >
         <div class="lg:col-span-3">
           <SectionsSectionHeading
             :eyebrow="$t('sections.contact.eyebrow')"
@@ -62,7 +64,7 @@ const channels = [
                 <span class="block font-mono text-xs font-medium text-surface-600">
                   {{ channel.label }}
                 </span>
-                <span class="block truncate font-semibold text-surface-950">
+                <span class="block font-semibold wrap-anywhere text-surface-950">
                   {{ channel.value }}
                 </span>
               </span>

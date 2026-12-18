@@ -34,7 +34,7 @@ const groups: { kind: TimelineKind; icon: string }[] = [
                 class="absolute top-1.5 -left-[31px] size-3 rounded-full border-2 border-surface-50 bg-primary-500"
                 aria-hidden="true"
               />
-              <p class="text-sm font-medium text-surface-600">
+              <p class="font-mono text-xs font-medium text-surface-600">
                 {{ $t(`experience.${item.id}.period`) }}
               </p>
               <p class="mt-1 font-semibold text-surface-950">

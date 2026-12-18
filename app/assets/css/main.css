@@ -1,6 +1,11 @@
 @import 'tailwindcss';
 
 @theme {
+  /* Fonts: Geist for everything, Geist Mono for small 'technical' labels.
+     @nuxt/fonts sees these names and downloads the files at build time. */
+  --font-sans: 'Geist', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, monospace;
+
   /* Remove Tailwind's default palette: only the colors below exist */
   --color-*: initial;
 

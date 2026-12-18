@@ -8,6 +8,9 @@ function toggleMenu() {
 function closeMenu() {
   isMenuOpen.value = false
 }
+
+const { locale } = useI18n()
+const cvHref = computed(() => `/cv/ariadna-delgado-cv-${locale.value}.pdf`)
 </script>
 
 <template>
@@ -43,6 +46,17 @@ function closeMenu() {
       <div class="flex items-center gap-2">
         <LanguageSwitcher />
 
+        <a
+          :href="cvHref"
+          target="_blank"
+          rel="noopener"
+          :aria-label="$t('a11y.cv')"
+          class="hidden items-center gap-1.5 rounded-lg border-2 border-primary-600 px-3 py-1 text-sm font-semibold text-primary-700 transition-colors hover:bg-primary-50 md:inline-flex"
+        >
+          <Icon name="lucide:file-down" class="size-4" aria-hidden="true" />
+          {{ $t('nav.cv') }}
+        </a>
+
         <!-- Mobile: menu button -->
         <button
           type="button"
@@ -73,6 +87,17 @@ function closeMenu() {
             @click="closeMenu"
           >
             {{ $t(`nav.${section}`) }}
+          </a>
+          <a
+            :href="cvHref"
+            target="_blank"
+            rel="noopener"
+            :aria-label="$t('a11y.cv')"
+            class="mt-2 flex items-center justify-center gap-2 rounded-lg border-2 border-primary-600 px-3 py-2.5 font-semibold text-primary-700 transition-colors hover:bg-primary-50"
+            @click="closeMenu"
+          >
+            <Icon name="lucide:file-down" class="size-5" aria-hidden="true" />
+            {{ $t('nav.cv') }}
           </a>
         </nav>
       </div>

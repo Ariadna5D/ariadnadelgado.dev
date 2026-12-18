@@ -1,4 +1,8 @@
 {
+  "seo": {
+    "title": "Ariadna Delgado · Desarrolladora web full-stack junior",
+    "description": "Portfolio de Ariadna Delgado, desarrolladora web full-stack junior (Vue, React, NestJS, TypeScript): proyectos, experiencia y contacto."
+  },
   "tags": {
     "live": "Online",
     "in-progress": "En desarrollo",
@@ -14,7 +18,7 @@
       "summary": "Una plataforma kanban para gestionar todos tus proyectos de un vistazo: tableros Scrum, gestión de tareas, puntos de esfuerzo y mucho más.",
       "imageAlt": "Tablero kanban de Geckard con tarjetas de tareas organizadas en columnas",
       "highlights": {
-        "realtime": "Notificaciones en tiempo real con Socket.IO y tableros que se actualizan solos.",
+        "realtime": "Notificaciones en tiempo real y tableros que se actualizan solos.",
         "roles": "Roles y permisos, con invitaciones al equipo.",
         "payments": "Planes de pago con Stripe.",
         "deployed": "Con Docker y desplegada en mi propio servidor."
@@ -58,13 +62,15 @@
     "closeMenu": "Cerrar menú",
     "browserFrame": "Vista previa de {name}",
     "demoOf": "Demo en vivo de {name}",
-    "codeOf": "Código de {name}"
+    "codeOf": "Código de {name}",
+    "cv": "Descargar mi CV (PDF)"
   },
   "nav": {
     "projects": "Proyectos",
     "experience": "Experiencia",
     "about": "Sobre mí",
-    "contact": "Contacto"
+    "contact": "Contacto",
+    "cv": "CV"
   },
   "hero": {
     "status": "Disponible para trabajar",

@@ -9,7 +9,7 @@ defineProps<{
 
 <template>
   <section id="projects" class="scroll-mt-20">
-    <div class="sheet">
+    <div class="sheet sheet-translucent">
       <div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 xl:py-24">
         <SectionsSectionHeading
           :eyebrow="$t('sections.projects.eyebrow')"

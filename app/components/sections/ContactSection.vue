@@ -30,7 +30,7 @@ const channels = [
 
 <template>
   <section id="contact" class="scroll-mt-20">
-    <div class="sheet">
+    <div class="sheet sheet-translucent">
       <div
         class="mx-auto grid max-w-5xl grid-cols-1 gap-12 px-5 py-14 sm:px-6 xl:py-24 lg:grid-cols-2 lg:items-center"
       >

@@ -9,9 +9,8 @@ defineProps<{
 
 <template>
   <section id="projects" class="scroll-mt-20">
-    <!-- Divider line and soft white sheet only as wide as the content: the shapes stay visible on the sides -->
-    <div class="mx-auto max-w-6xl border-t border-surface-200 bg-white/50">
-      <div class="mx-auto max-w-5xl px-6 py-24">
+    <div class="sheet sheet-translucent">
+      <div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 xl:py-24">
         <SectionsSectionHeading
           :eyebrow="$t('sections.projects.eyebrow')"
           :title="$t('sections.projects.featuredTitle')"

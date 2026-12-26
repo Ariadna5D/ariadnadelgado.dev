@@ -15,7 +15,7 @@ export const projects: Project[] = [
       poster: '/projects/geckard.webp',
       videos: ['/projects/geckard.webm', '/projects/geckard.mp4'],
     },
-    highlights: ['realtime', 'roles', 'payments', 'deployed'],
+    highlights: ['sprints', 'roles', 'payments', 'deployed'],
   },
 
   // Others

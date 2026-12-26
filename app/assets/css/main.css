@@ -52,6 +52,34 @@
   --color-surface-950: #150f1e;
 }
 
+/* ---------- Section sheet ----------
+   The white panel behind each section. On phones and tablets it is a rounded
+   card with a soft violet shadow; on wide screens, a column with the
+   background shapes on both sides.
+   - sheet: almost opaque on small screens, for sections with plain text.
+   - sheet-translucent: lets the shapes show through. Only for sections whose
+     content already sits on its own white cards, so the text stays readable. */
+@utility sheet {
+  margin: 1.25rem 0.75rem;
+  border: 1px solid var(--color-surface-200);
+  border-radius: var(--radius-3xl);
+  background-color: color-mix(in oklab, var(--color-white) var(--sheet-opacity, 88%), transparent);
+  box-shadow: 0 12px 32px -16px color-mix(in oklab, var(--color-primary-900) 22%, transparent);
+
+  @variant xl {
+    max-width: var(--container-6xl);
+    margin: 0 auto;
+    border-width: 1px 0 0;
+    border-radius: 0;
+    background-color: color-mix(in oklab, var(--color-white) 50%, transparent);
+    box-shadow: none;
+  }
+}
+
+@utility sheet-translucent {
+  --sheet-opacity: 45%;
+}
+
 /* ---------- Motion ----------
    Everything here only runs if the visitor has NOT asked their system to
    reduce motion. Without animations, the content is simply visible. */
@@ -127,12 +155,14 @@
     }
 
     /* Cards in the same row come in one after another:
-       each card gets --stagger (0, 1, 2…) and starts a bit later. */
+       each card gets --stagger (0, 1, 2…) and starts a bit later.
+       The range is in px, not %, so a tall card on a phone is fully visible
+       soon after it appears instead of staying faded while you read it. */
     .reveal-card {
       animation: card-in linear both;
       animation-timeline: view();
-      animation-range: entry calc(10% + var(--stagger, 0) * 15%) entry
-        calc(100% + var(--stagger, 0) * 15%);
+      animation-range: entry calc(40px + var(--stagger, 0) * 60px) entry
+        calc(300px + var(--stagger, 0) * 60px);
     }
   }
 }

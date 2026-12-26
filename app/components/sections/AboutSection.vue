@@ -21,9 +21,10 @@ const highlights = [
 
 <template>
   <section id="about" class="scroll-mt-20">
-    <!-- Divider line and soft white sheet only as wide as the content: the shapes stay visible on the sides -->
-    <div class="mx-auto max-w-6xl border-t border-surface-200 bg-white/50">
-      <div class="mx-auto grid max-w-5xl grid-cols-1 gap-12 px-6 py-24 lg:grid-cols-5">
+    <div class="sheet">
+      <div
+        class="mx-auto grid max-w-5xl grid-cols-1 gap-12 px-5 py-14 sm:px-6 xl:py-24 lg:grid-cols-5"
+      >
         <div class="lg:col-span-3">
           <SectionsSectionHeading
             :eyebrow="$t('sections.about.eyebrow')"

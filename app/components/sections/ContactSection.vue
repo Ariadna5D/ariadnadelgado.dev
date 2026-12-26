@@ -30,10 +30,9 @@ const channels = [
 
 <template>
   <section id="contact" class="scroll-mt-20">
-    <!-- Same width as the other dividers -->
-    <div class="mx-auto max-w-6xl border-t border-surface-200">
+    <div class="sheet">
       <div
-        class="mx-auto grid max-w-5xl grid-cols-1 gap-12 px-6 py-24 lg:grid-cols-2 lg:items-center"
+        class="mx-auto grid max-w-5xl grid-cols-1 gap-12 px-5 py-14 sm:px-6 xl:py-24 lg:grid-cols-2 lg:items-center"
       >
         <div>
           <SectionsSectionHeading
@@ -51,7 +50,7 @@ const channels = [
               :href="channel.href"
               :target="channel.external ? '_blank' : undefined"
               :rel="channel.external ? 'noopener noreferrer' : undefined"
-              class="group flex items-center gap-4 rounded-2xl border border-surface-200 bg-white p-4 transition-colors hover:border-primary-300"
+              class="group flex items-center gap-3 rounded-2xl border border-surface-200 bg-white p-3 sm:gap-4 sm:p-4 transition-colors hover:border-primary-300"
             >
               <span
                 class="grid size-11 shrink-0 place-items-center rounded-xl bg-primary-50 text-primary-600 transition-colors group-hover:bg-primary-600 group-hover:text-white"
@@ -64,7 +63,9 @@ const channels = [
                 <span class="block font-mono text-xs font-medium text-surface-600">
                   {{ channel.label }}
                 </span>
-                <span class="block font-semibold wrap-anywhere text-surface-950">
+                <span
+                  class="block text-sm font-semibold wrap-anywhere text-surface-950 sm:text-base"
+                >
                   {{ channel.value }}
                 </span>
               </span>

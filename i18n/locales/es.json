@@ -18,7 +18,7 @@
       "summary": "Una plataforma kanban para gestionar todos tus proyectos de un vistazo: tableros Scrum, gestión de tareas, puntos de esfuerzo y mucho más.",
       "imageAlt": "Tablero kanban de Geckard con tarjetas de tareas organizadas en columnas",
       "highlights": {
-        "realtime": "Notificaciones en tiempo real y tableros que se actualizan solos.",
+        "sprints": "Sprints con resumen al cerrar y planning poker para estimar.",
         "roles": "Roles y permisos, con invitaciones al equipo.",
         "payments": "Planes de pago con Stripe.",
         "deployed": "Con Docker y desplegada en mi propio servidor."
@@ -101,7 +101,7 @@
       "highlights": {
         "geckard": {
           "title": "He hecho sola una app full-stack.",
-          "text": "Geckard, mi proyecto final: un tablero kanban con notificaciones en tiempo real, roles y permisos, y pagos con Stripe. Me titulé con el mejor expediente de Informática de mi centro."
+          "text": "Geckard: un tablero kanban con sprints, planning poker, roles y permisos, y pagos con Stripe. Lo he desplegado en mi propio servidor."
         },
         "team": {
           "title": "He coordinado un equipo de siete personas.",
@@ -155,7 +155,7 @@
       "period": "2026",
       "role": "Técnico Superior en Desarrollo de Aplicaciones Web (DAW)",
       "place": "IES San Sebastián",
-      "summary": "Mejor expediente de Informática del centro. Proyecto final: Geckard."
+      "summary": "Mejor expediente de Informática del centro. Proyecto final: Geckard (9,99 sobre 10)."
     },
     "gamedev": {
       "period": "2023 – 2024",

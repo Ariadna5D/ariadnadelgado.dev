@@ -18,7 +18,7 @@
       "summary": "A kanban platform to manage all your projects at a glance: Scrum boards, task management, story points and much more.",
       "imageAlt": "Geckard kanban board with task cards organised in columns",
       "highlights": {
-        "realtime": "Real-time notifications, and boards that refresh on their own.",
+        "sprints": "Sprints with a closing summary, and planning poker to estimate.",
         "roles": "Roles and permissions, with team invitations.",
         "payments": "Paid plans with Stripe payments.",
         "deployed": "Dockerised and deployed on my own server."
@@ -101,7 +101,7 @@
       "highlights": {
         "geckard": {
           "title": "Built a full-stack app on my own.",
-          "text": "Geckard, my final project: a kanban board with real-time notifications, roles and permissions, and Stripe payments. I graduated with the best Computer Science record at my school."
+          "text": "Geckard: a kanban board with sprints, planning poker, roles and permissions, and Stripe payments. I deployed it on my own server."
         },
         "team": {
           "title": "Co-led a team of seven developers.",
@@ -155,7 +155,7 @@
       "period": "2026",
       "role": "Higher Technician in Web Application Development (DAW)",
       "place": "IES San Sebastián",
-      "summary": "Best Computer Science record at the school. Final project: Geckard."
+      "summary": "Best Computer Science record at the school. Final project: Geckard (9.99 out of 10)."
     },
     "gamedev": {
       "period": "2023 – 2024",

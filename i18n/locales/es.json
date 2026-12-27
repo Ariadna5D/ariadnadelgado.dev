@@ -73,7 +73,6 @@
     "cv": "CV"
   },
   "hero": {
-    "status": "Disponible para trabajar",
     "greeting": "Hola, soy",
     "role": "Desarrolladora web full-stack junior",
     "summary": "Construyo aplicaciones web de principio a fin con Vue, React, NestJS y TypeScript: desde el diseño de la base de datos hasta la interfaz de usuario.",
@@ -100,12 +99,12 @@
       "intro": "Soy desarrolladora full-stack junior. Me gusta llevar una idea desde la base de datos hasta la pantalla, y hacerlo en equipo.",
       "highlights": {
         "geckard": {
-          "title": "He hecho sola una app full-stack.",
+          "title": "He desarrollado una app full-stack como proyecto individual.",
           "text": "Geckard: un tablero kanban con sprints, planning poker, roles y permisos, y pagos con Stripe. Lo he desplegado en mi propio servidor."
         },
         "team": {
           "title": "He coordinado un equipo de siete personas.",
-          "text": "Junto a otro compañero, para crear con Vue y NestJS una web interna de gamificación de cursos. Organizaba las reuniones, estimaba tareas y mantenía el Scrum y el Kanban."
+          "text": "Junto a otro compañero, para crear con Vue y NestJS una web interna de gamificación de cursos. Organizábamos las reuniones, la estimación de tareas y el trabajo con Scrum y Kanban."
         },
         "jam": {
           "title": "He liderado dos equipos de videojuegos.",
@@ -124,7 +123,7 @@
     "contact": {
       "eyebrow": "Contacto",
       "title": "Hablemos",
-      "text": "Busco mi primer puesto a jornada completa como desarrolladora web, en remoto o presencial. Si crees que puedo encajar en tu equipo, me encantará saber de ti."
+      "text": "Busco mi primer puesto a jornada completa como desarrolladora web, en remoto, híbrido o presencial. Si crees que puedo encajar en tu equipo, me encantará saber de ti."
     },
     "experience": {
       "eyebrow": "Trayectoria",
